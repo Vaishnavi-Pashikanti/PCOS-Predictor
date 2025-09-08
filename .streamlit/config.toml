@@ -1,0 +1,8 @@
+# pcod_app/.streamlit/config.toml
+
+[theme]
+base="light"
+primaryColor="#ff4b4b"
+backgroundColor="#ffffff"
+secondaryBackgroundColor="#f9f9f9"
+textColor="#000000"
